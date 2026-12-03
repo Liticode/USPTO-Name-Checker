@@ -15,6 +15,13 @@ USPTO Name Checker is a research tool for screening a proposed trademark before 
 
 Before you file an application, adopt a brand, or respond to a refusal, have a licensed trademark attorney review the full record.
 
+## Quick start
+
+1. Get a free USPTO API key at [account.uspto.gov/api-manager](https://account.uspto.gov/api-manager) and set it as `USPTO_TSDR_API_KEY`.
+2. Clone this repo and open it in any AI agent harness that can browse the web and run shell commands, such as Claude Code, Cursor, Codex or a Grok Bot.
+3. Paste this prompt: *"Follow METHOD.md exactly to screen the proposed trademark [MARK] for [goods or services]. Log every search and decision as the method requires, and produce the report it describes."*
+4. Read the report as a starting point, and have a trademark attorney review it before you rely on it.
+
 ## What this is
 
 A written, step-by-step method (`METHOD.md`, nodes N1 to N8) for a first-pass screen of a proposed U.S. trademark under Lanham Act Section 2, mainly likelihood of confusion (Section 2(d)) and mere descriptiveness (Section 2(e)(1)). It is meant to be followed by a person or by an AI agent that can search USPTO records, and it asks the runner to log every query, count and decision so a lawyer can check the work.
