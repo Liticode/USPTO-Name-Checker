@@ -1,0 +1,38 @@
+USPTO Name Checker
+Copyright 2026 Liticode
+
+This project is licensed under the Apache License, Version 2.0 (see LICENSE).
+It is not affiliated with, endorsed by, or connected to the United States
+Patent and Trademark Office (USPTO).
+
+Third-party and government material
+-----------------------------------
+
+1. USPTO materials are U.S. government works. Text taken from USPTO and
+   Trademark Trial and Appeal Board (TTAB) publications (office actions,
+   Board decisions, the TMEP, API documentation) is produced by the U.S.
+   government. Most government-produced material is not subject to copyright
+   restrictions within the United States and may be freely copied and
+   distributed. The USPTO asks that it be acknowledged, for example:
+   "Source: United States Patent and Trademark Office, www.uspto.gov".
+   The USPTO reserves the right to assert copyright protection
+   internationally. These materials are not relicensed under Apache-2.0; they
+   stay what they are. Not everything on USPTO websites is a government work:
+   documents filed by applicants, specimens, photographs and other
+   third-party material may be protected by copyright.
+
+2. Third-party trademarks and images are not free to use as marks. Every
+   mark, name and logo mentioned in this repository belongs to its owner and
+   appears only to identify a public USPTO record or a decided case. Nothing
+   here is a license to use any mark. The USPTO publishes trademark images for
+   public information and says that use of a mark taken from its records must
+   follow the owner's own licensing policies. This repository does not include
+   trademark images.
+
+3. Court and Board opinions are included as retrieved from public sources
+   (court and USPTO websites, CourtListener, OpenJurist). Judicial opinions are
+   generally not subject to copyright in the United States.
+
+4. No USPTO bulk data files are included. See "Getting the data" in the
+   README for where to obtain USPTO data yourself, and follow the USPTO's
+   terms of use: https://www.uspto.gov/terms-use-uspto-websites

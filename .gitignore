@@ -1,0 +1,46 @@
+# Secrets and key material: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*secret*
+*credentials*
+uspto_tsdr_key
+uspto_tsdr_key.*
+.USPTO_TSDR_API_KEY
+**/secrets/
+
+# Downloaded USPTO / TTAB data (get it yourself; see README "Getting the data")
+data/
+downloads/
+download/
+raw/
+cache/
+work/
+searches/
+**/work/docs/
+*.zip
+*.gz
+*.tar
+*.xml
+*.har
+*.headers
+*.body
+
+# Local scratch
+*.local.sh
+/local/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
