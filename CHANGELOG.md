@@ -18,4 +18,9 @@ Pass bar throughout: at least 85% agreement, every knockout caught, no false Cle
 
 ## Closed
 
-Method development stopped at version 0.9 with status "NOT VALIDATED, CLOSED". The remaining gap is search recall on near spellings and related goods, and the unpredictability of examiner judgment. Use the method only as a screening aid; every result needs a trademark attorney's review.
+Method development was closed on 2026-12-07 at version 0.9, with status "NOT VALIDATED, CLOSED". Three independent holdouts scored 78.1%, 72.2% and 61.1%, each below the pass bar. Two failure modes are on record:
+
+1. **Recall.** Near-spelling variants and conflicts in related but different classes were missed, so those marks never reached the comparison step.
+2. **Prediction.** The method could not reliably predict when an examiner would withdraw a refusal or how an examiner would rule on descriptiveness (Section 2(e)(1)).
+
+Single runs are not fully repeatable: on identical input, some calls shifted by one risk level between runs. Use the method only as a screening aid; every result needs a trademark attorney's review.
